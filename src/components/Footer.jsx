@@ -83,11 +83,11 @@ const Footer = () => {
             <ul className="space-y-3 text-gray-400">
 
               <li>
-                School ERP
+                ERP Solutions
               </li>
 
               <li>
-                Gym ERP
+                CRM & Buisness Automation
               </li>
 
               <li>
