@@ -4,45 +4,64 @@ const Services = () => {
     {
       title: "Custom ERP Development",
       description:
-        "Powerful ERP systems designed for schools, gyms and businesses."
+        "Enterprise-grade ERP solutions for businesses, organizations and industries."
     },
     {
-      title: "School ERP Solutions",
+      title: "CRM & Business Automation",
       description:
-        "Complete school management software with students, teachers, fees and reports."
+        "Customer relationship management, lead tracking and workflow automation systems."
     },
     {
-      title: "Gym Management Software",
+      title: "POS & Billing Systems",
       description:
-        "Modern gym ERP for members, trainers, attendance and payments."
+        "Modern POS software with billing, inventory, invoicing and sales management."
     },
     {
       title: "Business Websites",
       description:
-        "Professional responsive websites that represent your brand worldwide."
+        "Professional corporate websites, portfolios and company profiles with responsive design."
     },
     {
       title: "SaaS Development",
       description:
-        "Cloud based scalable software platforms for growing businesses."
+        "Scalable cloud-based SaaS applications built for startups and enterprises."
     },
     {
       title: "Dashboard Design",
       description:
-        "Beautiful modern dashboards with excellent user experience."
+        "Modern admin dashboards with analytics, reports and intuitive user experience."
+    },
+    {
+      title: "Mobile App Development",
+      description:
+        "Android and cross-platform mobile applications with powerful backend integration."
     },
     {
       title: "API Integration",
       description:
-        "Secure API connections between your applications and services."
+        "REST APIs, third-party integrations, payment gateways and cloud services."
     },
     {
       title: "Database Development",
       description:
-        "Reliable database architecture for fast and secure applications."
+        "High-performance database architecture using PostgreSQL, MySQL, MongoDB and SQLite."
+    },
+    {
+      title: "E-Commerce Solutions",
+      description:
+        "Complete online stores with secure payments, inventory and order management."
+    },
+    {
+      title: "HR & Payroll Systems",
+      description:
+        "Employee management, attendance, payroll processing and HR automation."
+    },
+    {
+      title: "AI & Custom Software",
+      description:
+        "AI-powered applications, automation tools and tailor-made software for every business."
     }
   ];
-
 
   return (
     <section
@@ -52,35 +71,29 @@ const Services = () => {
 
       <div className="max-w-7xl mx-auto px-6">
 
-
         <div className="text-center mb-16">
 
           <span className="text-blue-600 font-semibold">
             Our Services
           </span>
 
-
           <h2 className="mt-4 text-4xl md:text-5xl font-bold text-gray-900">
             Software Solutions We Build
           </h2>
 
-
           <p className="mt-5 text-gray-600 text-lg">
-            Helping businesses transform ideas into powerful digital products.
+            We design, develop and deploy powerful software solutions for startups, businesses and enterprises worldwide.
           </p>
 
         </div>
 
-
-
         <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
-
 
           {services.map((service, index) => (
 
             <div
               key={index}
-              className="bg-white rounded-3xl p-7 shadow-sm hover:shadow-xl transition border border-gray-100"
+              className="bg-white rounded-3xl p-7 shadow-sm hover:shadow-xl transition duration-300 border border-gray-100 hover:-translate-y-2"
             >
 
               <div className="w-12 h-12 rounded-2xl bg-blue-100 flex items-center justify-center text-blue-600 font-bold text-xl">
@@ -89,13 +102,11 @@ const Services = () => {
 
               </div>
 
-
               <h3 className="mt-5 text-xl font-bold text-gray-900">
 
                 {service.title}
 
               </h3>
-
 
               <p className="mt-3 text-gray-600 leading-7">
 
@@ -103,21 +114,16 @@ const Services = () => {
 
               </p>
 
-
             </div>
 
           ))}
 
-
         </div>
 
-
       </div>
-
 
     </section>
   );
 };
-
 
 export default Services;

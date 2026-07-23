@@ -12,5 +12,9 @@ body,
   width: 100%;
   min-height: 100%;
   font-family: Arial, Helvetica, sans-serif;
-  background: #ffffff;
+  background: #0a0a0a;   /* Dark background for hero */
+}
+
+body {
+  background: #0a0a0a;
 }
